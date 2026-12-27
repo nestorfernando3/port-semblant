@@ -4,11 +4,11 @@
   const quieto = matchMedia('(prefers-reduced-motion: reduce)');
   const LOCALES = {
     // Puntos en el cuadro (0 a 1), foco horizontal en pantallas anchas y estrechas, y trazo del pigmento.
-    1: { signo: [.54, .39], a: [.56, .62], b: [.327, .66], fa: [.57, .6], fb: [.372, .7], ancho: .51, angosto: .42, veta: 0, orilla: 1 },
-    2: { signo: [.58, .42], a: [.395, .62], b: [.25, .64], fa: [.42, .64], fb: [.345, .67], ancho: .45, angosto: .43, veta: .15, orilla: 1 },
-    3: { signo: [.562, .5], a: [.243, .63], b: [.425, .64], fa: [.232, .61], fb: [.413, .62], ancho: .36, angosto: .4, veta: .8, orilla: .35 },
-    4: { signo: [.497, .63], a: [.331, .65], b: [.66, .66], fa: [.351, .65], fb: [.655, .67], ancho: .5, angosto: .5, veta: .9, orilla: .2 },
-    5: { signo: [.467, .42], a: [.236, .7], b: [.732, .7], ancho: .48, angosto: .485, veta: .6, orilla: 0, abierta: true },
+    1: { signo: [.536, .362], a: [.561, .640], b: [.273, .688], fa: [.573, .616], fb: [.329, .737], ancho: .499, angosto: .388, veta: 0, orilla: 1 },
+    2: { signo: [.597, .406], a: [.390, .628], b: [.228, .651], fa: [.418, .651], fb: [.334, .684], ancho: .452, angosto: .429, veta: .15, orilla: 1 },
+    3: { signo: [.580, .475], a: [.155, .657], b: [.412, .671], fa: [.142, .660], fb: [.397, .643], ancho: .315, angosto: .381, veta: .8, orilla: .35 },
+    4: { signo: [.495, .644], a: [.301, .669], b: [.686, .681], fa: [.325, .669], fb: [.680, .693], ancho: .499, angosto: .499, veta: .9, orilla: .2 },
+    5: { signo: [.461, .420], a: [.230, .700], b: [.726, .700], ancho: .474, angosto: .479, veta: .6, orilla: 0, abierta: true },
   };
 
   const VERTICE = 'attribute vec2 p; varying vec2 v; void main(){ v = p * .5 + .5; gl_Position = vec4(p, 0., 1.); }';
