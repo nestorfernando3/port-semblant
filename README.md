@@ -4,4 +4,4 @@ Página de presentación de Port-Semblant, un juego de Néstor De León Llanos s
 
 Ver la página: https://nestorfernando3.github.io/port-semblant/
 
-Imágenes, dibujos, música y textos © 2026 Néstor De León Llanos. Tipografías Alegreya y Lato, con licencia SIL Open Font License.
+Imágenes, dibujos, música y textos © 2026 Néstor De León Llanos. Tipografías Alegreya Sans, Sansita y Barlow Condensed, con licencia SIL Open Font License.

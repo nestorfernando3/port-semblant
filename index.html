@@ -4,166 +4,207 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Port-Semblant, un juego de Néstor De León Llanos</title>
-<meta name="description" content="Un juego pintado sobre una ciudad que perdió sus signos. Une cada letrero con quien lo usa y el color vuelve.">
+<meta name="description" content="Juego pintado en un puerto imaginario donde se superponen el Caribe y Francia. Une cada letrero con su gente y vuelve el color.">
 <meta property="og:title" content="Port-Semblant">
-<meta property="og:description" content="Une cada letrero con quien lo usa y el color vuelve.">
+<meta property="og:description" content="Juego pintado en un puerto imaginario donde se superponen el Caribe y Francia. Une cada letrero con su gente y vuelve el color.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
 <meta property="og:url" content="https://nestorfernando3.github.io/port-semblant/">
 <meta property="og:image" content="https://nestorfernando3.github.io/port-semblant/img/compartir.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#17161c">
+<meta name="theme-color" content="#f0ab35">
 <link rel="icon" href="img/icono.png">
-<link rel="preload" href="fonts/alegreya-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sansita-900-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fuentes.css">
 <link rel="stylesheet" href="css/pagina.css">
 <script src="js/pagina.js" defer></script>
 </head>
 <body>
 <a class="saltar" href="#ciudad">Saltar la portada</a>
-<svg width="0" height="0" class="defs" aria-hidden="true"><filter id="rasgado" x="-5%" y="-5%" width="115%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.004 0.02" numOctaves="5" seed="11" result="r"/><feColorMatrix in="r" values="1 0 0 0 0  0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 1" result="h"/><feDisplacementMap in="SourceGraphic" in2="h" scale="58" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <main>
-  <section class="mundo portada" id="distinguir" aria-labelledby="titulo">
-      <div class="escena" data-mundo="1">
-        <img src="img/m1-gris.webp" srcset="img/m1-gris-s.webp 1280w, img/m1-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="El puesto de pescado del mercado, en grises." fetchpriority="high">
-        <canvas aria-hidden="true"></canvas>
-        <svg class="hilo" aria-hidden="true"></svg>
-      </div>
-      <div class="papel">
+  <section class="mundo lado portada" id="distinguir" aria-labelledby="titulo">
+    <div class="muro fachada">
+      <div class="cuerpo">
         <h1 id="titulo"><span class="titulo-dibujado" role="img" aria-label="Port-Semblant"></span></h1>
-        <p class="premisa">Una ciudad pintada perdió sus signos. Une cada letrero con quien lo usa y el color vuelve.</p>
-        <div class="accion"><div class="mandos" role="group" aria-label="Une el letrero con">
-          <p class="orden">Une el letrero con</p>
-          <button type="button" data-uso="a" aria-pressed="false">Quien lo seca</button>
-          <button type="button" data-uso="b" aria-pressed="false">Quien lo pesca</button>
+        <p class="premisa">Un juego pintado en un puerto donde el Caribe y Francia comparten la misma calle. Un catálogo le cambió los letreros y la ciudad se quedó gris.</p>
+        <p>Lleva la línea del letrero hasta otra persona del puesto y mira qué cambia.</p>
+        <div class="accion">
+          <div class="mandos" role="group" aria-label="Une el letrero con">
+            <p class="orden">Une el letrero con</p>
+            <button type="button" data-uso="a" aria-pressed="false">Quien lo seca</button>
+            <button type="button" data-uso="b" aria-pressed="false">Quien lo pesca</button>
+          </div>
+          <p class="dicho" role="status" data-a="En el letrero cuelgan cuatro pescados al aire y el puesto se pinta de ocre y turquesa." data-b="Un pez naranja salta sobre olas azules en el letrero y la acuarela alcanza las redes."></p>
         </div>
-        <p class="dicho" role="status" data-a="Cuatro pescados colgados al aire, en ocre y turquesa." data-b="Un pez salta sobre las olas, en azul y naranja."></p></div>
-        <p class="nota">Cuatro personas venden pescado y ninguna vende lo mismo. A Le Catalogue le salió más barato imprimir un solo letrero para todas.</p>
+        <p>Allí hay quien tiende pescado a secar y quien lo trae recién sacado del mar. Con un solo letrero «POISSON» repetido en los puestos, nadie sabe dónde pedir lo que busca.</p>
       </div>
-  </section>
-
-  <section class="ciudad" id="ciudad">
-    <div class="prosa">
-      <h2>Alguien vendió la ciudad por catálogo</h2>
-      <p>Llegas al muelle antes del amanecer. En la única pared iluminada hay un cartel con una silueta como la tuya, pero con el círculo de la cabeza cerrado. Entras a buscar a quien lo imprimió.</p>
-      <p>Lo firma <em>Le Catalogue</em>. Todo lo que tocó quedó plano, limpio y a la venta, y quienes vivían de esos signos repiten desde entonces la pose del cartel. Con tu hilo de tinta puedes volver a unir el letrero, la cosa y la persona. Si a la línea le falta algo, el catálogo se la traga y la pone en venta.</p>
     </div>
-    <ul class="carteles"><li><img src="img/cartel-figure.webp" loading="lazy" alt="Cartel impreso de Le Catalogue: La Figure"></li><li><img src="img/cartel-marchande.webp" loading="lazy" alt="Cartel impreso de Le Catalogue: La Marchande"></li><li><img src="img/cartel-marchandise.webp" loading="lazy" alt="Cartel impreso de Le Catalogue: La Marchandise"></li><li><img src="img/cartel-carte.webp" loading="lazy" alt="Cartel impreso de Le Catalogue: La Carte"></li><li><img src="img/cartel-statue.webp" loading="lazy" alt="Cartel impreso de Le Catalogue: La Statue"></li><li><img src="img/cartel-facade.webp" loading="lazy" alt="Cartel impreso de Le Catalogue: La Façade"></li></ul>
+    <div class="escena" data-mundo="1">
+      <img src="img/m1-gris.webp" srcset="img/m1-gris-s.webp 1280w, img/m1-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="El puesto de pescado del mercado, en grises." fetchpriority="high">
+      <canvas aria-hidden="true"></canvas>
+      <svg class="hilo" aria-hidden="true"></svg>
+    </div>
+    <nav class="zocalo calle" aria-label="Secciones"><ul><li><a href="#ciudad">La ciudad</a></li><li><a href="#rastrear">Los barrios</a></li><li><a href="#dibujos">Los dibujos</a></li><li><a href="#juego">El juego</a></li></ul></nav>
   </section>
 
-    <section class="mundo" id="rastrear" aria-labelledby="t2">
-      <div class="escena" data-mundo="2">
-        <img src="img/m2-gris.webp" srcset="img/m2-gris-s.webp 1280w, img/m2-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="Un saco de café con la marca de una mano, en los almacenes del muelle, en grises." loading="lazy">
-        <canvas aria-hidden="true"></canvas>
-        <svg class="hilo" aria-hidden="true"></svg>
-      </div>
-      <div class="pie">
+  <section class="esquina" id="ciudad" aria-labelledby="t-nombres">
+    <div class="muro pared francia"><p class="placa" lang="fr">Port-Semblant</p></div>
+    <div class="muro pared caribe"><p class="pintado">La Otra<br>Orilla</p></div>
+    <div class="zocalo francia"></div><div class="zocalo caribe"></div>
+    <div class="muro dos-nombres">
+      <h2 id="t-nombres">Dos nombres para el mismo puerto</h2>
+      <p>En las placas la ciudad se llama «Port-Semblant», en francés, aunque en la calle la gente le dice «La Otra Orilla», y ningún nombre traduce al otro. Aquí el Caribe y Francia ocupan la misma acera sin repartírsela por mitades. Caminas unos metros y pasas del pescado secándose en el mercado al polvo del café en los almacenes, un estudio de fotografía a mediodía y una fiesta que cruza el barrio de noche.</p>
+    </div>
+  </section>
+
+  <section class="muro catalogo" aria-labelledby="t-catalogo">
+    <div class="prosa">
+      <h2 id="t-catalogo">Un catálogo sin nadie detrás</h2>
+      <p>Llegas al muelle antes del amanecer. En la única pared iluminada hay un cartel con una silueta como la tuya, salvo que lleva el círculo de la cabeza cerrado. Entras a las calles a buscar a quien lo imprimió, pero todo lo firma Le Catalogue y detrás de ese nombre no hay nadie.</p>
+      <p>Sus carteles en cuatro tintas, carmín, mostaza, crema y negro, aplanan los letreros de la ciudad y dejan a su gente repitiendo una pose. Con tu hilo de tinta vuelves a unir el letrero, la cosa y la persona, y entonces regresa el color, con su grano y su pincelada. Si a la línea le falta algo, el catálogo se la traga y la pone en venta.</p>
+    </div>
+    <div class="pegados">
+      <p class="aviso" lang="fr">Défense d’afficher</p>
+      <ul class="carteles"><li><img src="img/cartel-figure.webp" width="620" height="874" loading="lazy" alt="Cartel impreso de Le Catalogue: La Figure"></li><li><img src="img/cartel-marchande.webp" width="620" height="854" loading="lazy" alt="Cartel impreso de Le Catalogue: La Marchande"></li><li><img src="img/cartel-marchandise.webp" width="620" height="842" loading="lazy" alt="Cartel impreso de Le Catalogue: La Marchandise"></li><li><img src="img/cartel-carte.webp" width="620" height="778" loading="lazy" alt="Cartel impreso de Le Catalogue: La Carte Postale"></li><li><img src="img/cartel-statue.webp" width="620" height="872" loading="lazy" alt="Cartel impreso de Le Catalogue: La Statue"></li><li><img src="img/cartel-facade.webp" width="620" height="862" loading="lazy" alt="Cartel impreso de Le Catalogue: La Façade"></li></ul>
+    </div>
+  </section>
+
+  <section class="mundo ancho" id="rastrear" aria-labelledby="t2">
+    <div class="escena" data-mundo="2">
+      <img src="img/m2-gris.webp" srcset="img/m2-gris-s.webp 1280w, img/m2-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="Un saco de café con la marca de una mano, en los almacenes del muelle, en grises." loading="lazy">
+      <canvas aria-hidden="true"></canvas>
+      <svg class="hilo" aria-hidden="true"></svg>
+    </div>
+    <div class="muro fachada">
+      <div class="cuerpo">
         <h2 id="t2">Rastrear</h2>
         <div class="relato">
-          <p class="donde">Almacenes del muelle. A media mañana, en acuarela con tinta corrida.</p>
-          <p>El letrero anuncia «Café d’origine» y no dice de quién. Sobre el saco hay una mano marcada, y por el suelo sigue un rastro de polvo.</p>
+          <p class="donde">Almacenes del muelle, a media mañana. Acuarela con tinta corrida.</p>
+          <p>El cartel anuncia «Café d’origine», así a secas, sin decir de qué manos salió. Pero el saco todavía tiene marcada una palma abierta y por el suelo del muelle sigue un rastro de polvo.</p>
         </div>
-        <div class="accion"><div class="mandos" role="group" aria-label="Une el letrero con">
-          <p class="orden">Une el letrero con</p>
-          <button type="button" data-uso="a" aria-pressed="false">Quien lo cultivó</button>
-          <button type="button" data-uso="b" aria-pressed="false">Quien lo carga</button>
+        <div class="accion">
+          <div class="mandos" role="group" aria-label="Une el letrero con">
+            <p class="orden">Une el letrero con</p>
+            <button type="button" data-uso="a" aria-pressed="false">Quien lo cultivó</button>
+            <button type="button" data-uso="b" aria-pressed="false">Quien lo carga</button>
+          </div>
+          <p class="dicho" role="status" data-a="La mano abierta y las hojas toman el letrero, pintado en verde y tierra roja." data-b="El gancho de carga y el saco pasan al letrero, entre manchas de añil y óxido."></p>
         </div>
-        <p class="dicho" role="status" data-a="La mano y las hojas ocupan el letrero, en verde y tierra roja." data-b="El gancho y el saco ocupan el letrero, en añil y óxido."></p></div>
       </div>
-    </section>
-    <section class="mundo" id="desmontar" aria-labelledby="t3">
-      <div class="escena" data-mundo="3">
-        <img src="img/m3-gris.webp" srcset="img/m3-gris-s.webp 1280w, img/m3-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="Un estudio de fotografía en el Pasaje, con una postal en el caballete, en grises." loading="lazy">
-        <canvas aria-hidden="true"></canvas>
-        <svg class="hilo" aria-hidden="true"></svg>
-      </div>
-      <div class="pie">
+      <div class="zocalo"></div>
+    </div>
+  </section>
+
+  <section class="mundo lado derecha" id="desmontar" aria-labelledby="t3">
+    <div class="escena" data-mundo="3">
+      <img src="img/m3-gris.webp" srcset="img/m3-gris-s.webp 1280w, img/m3-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="Un estudio de fotografía en el Pasaje, con una postal en el caballete, en grises." loading="lazy">
+      <canvas aria-hidden="true"></canvas>
+      <svg class="hilo" aria-hidden="true"></svg>
+    </div>
+    <div class="muro fachada">
+      <div class="cuerpo">
         <h2 id="t3">Desmontar</h2>
         <div class="relato">
-          <p class="donde">El Pasaje. A mediodía, en acrílico.</p>
-          <p>La postal muestra a una vendedora que posa. Dejó fuera al fotógrafo, el telón pintado y la carga que ella llevaba.</p>
+          <p class="donde">El Pasaje, a mediodía. Acrílico.</p>
+          <p>En el caballete, la postal «La Vendeuse» muestra a una vendedora posando quieta. Para armar la estampa dejaron fuera del recorte la carga que traía, el telón pintado del fondo y a quien maneja la cámara.</p>
         </div>
-        <div class="accion"><div class="mandos" role="group" aria-label="Une el letrero con">
-          <p class="orden">Une el letrero con</p>
-          <button type="button" data-uso="a" aria-pressed="false">La vendedora</button>
-          <button type="button" data-uso="b" aria-pressed="false">Quien pintó el telón</button>
+        <div class="accion">
+          <div class="mandos" role="group" aria-label="Une el letrero con">
+            <p class="orden">Une el letrero con</p>
+            <button type="button" data-uso="a" aria-pressed="false">La vendedora</button>
+            <button type="button" data-uso="b" aria-pressed="false">Quien pintó el telón</button>
+          </div>
+          <p class="dicho" role="status" data-a="El cuadro se abre en rojo y verde alrededor de la postal, y ella decide cómo aparecer." data-b="El encuadre se ensancha en violeta y amarillo para mostrar el montaje y la firma del taller."></p>
         </div>
-        <p class="dicho" role="status" data-a="La postal se ensancha y ella decide cómo aparece." data-b="La postal se ensancha y el taller firma su trabajo."></p></div>
       </div>
-    </section>
-    <section class="mundo" id="disputar" aria-labelledby="t4">
-      <div class="escena" data-mundo="4">
-        <img src="img/m4-gris.webp" srcset="img/m4-gris-s.webp 1280w, img/m4-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="El monumento de la Ciudad Alta con dos nombres, en grises." loading="lazy">
-        <canvas aria-hidden="true"></canvas>
-        <svg class="hilo" aria-hidden="true"></svg>
-      </div>
-      <div class="pie">
+      <div class="zocalo"></div>
+    </div>
+  </section>
+
+  <section class="mundo ancho" id="disputar" aria-labelledby="t4">
+    <div class="escena" data-mundo="4">
+      <img src="img/m4-gris.webp" srcset="img/m4-gris-s.webp 1280w, img/m4-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="El monumento de la Ciudad Alta con dos nombres, en grises." loading="lazy">
+      <canvas aria-hidden="true"></canvas>
+      <svg class="hilo" aria-hidden="true"></svg>
+    </div>
+    <div class="muro fachada">
+      <div class="cuerpo">
         <h2 id="t4">Disputar</h2>
         <div class="relato">
-          <p class="donde">Ciudad Alta. Al atardecer, en acrílico denso.</p>
-          <p>La placa dice «Port-Semblant». La gente dice «La Otra Orilla». Aquí ningún nombre borra al otro.</p>
+          <p class="donde">Ciudad Alta, al atardecer. Acrílico denso.</p>
+          <p>Sobre la piedra del monumento, Le Catalogue clavó una sola placa impresa con «Port-Semblant», como si eso zanjara el asunto. Arriba siguen frente a frente «Port-Semblant» y «La Otra Orilla», porque aquí ningún nombre borra al otro.</p>
         </div>
-        <div class="accion"><div class="mandos" role="group" aria-label="Une el letrero con">
-          <p class="orden">Une el letrero con</p>
-          <button type="button" data-uso="a" aria-pressed="false">La biblioteca</button>
-          <button type="button" data-uso="b" aria-pressed="false">La plaza</button>
+        <div class="accion">
+          <div class="mandos" role="group" aria-label="Une el letrero con">
+            <p class="orden">Une el letrero con</p>
+            <button type="button" data-uso="a" aria-pressed="false">La biblioteca</button>
+            <button type="button" data-uso="b" aria-pressed="false">La plaza</button>
+          </div>
+          <p class="dicho" role="status" data-a="Un libro abierto corona el monumento; la biblioteca anota los dos nombres y los guarda juntos." data-b="La plaza canta los dos nombres a la vez y los pinta en grande sobre el suelo."></p>
         </div>
-        <p class="dicho" role="status" data-a="Escribe los dos nombres y los deja juntos." data-b="Canta los dos nombres y los pinta en el suelo."></p></div>
       </div>
-    </section>
-    <section class="mundo" id="dudar" aria-labelledby="t5">
-      <div class="escena" data-mundo="5">
-        <img src="img/m5-gris.webp" srcset="img/m5-gris-s.webp 1280w, img/m5-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="Una casa del Barrio Viejo con un letrero impreso, en grises." loading="lazy">
-        <canvas aria-hidden="true"></canvas>
-        <svg class="hilo" aria-hidden="true"></svg>
-      </div>
-      <div class="pie">
+      <div class="zocalo"></div>
+    </div>
+  </section>
+
+  <section class="mundo lado" id="dudar" aria-labelledby="t5">
+    <div class="muro fachada">
+      <div class="cuerpo">
         <h2 id="t5">Dudar</h2>
         <div class="relato">
-          <p class="donde">Barrio Viejo. De noche, en óleo.</p>
-          <p>«Maison typique», dice el letrero. La casa copia una postal que copia otra postal. No busques la primera: suelta la línea en el aire y deja que alguien la tome.</p>
+          <p class="donde">Barrio Viejo, de noche. Óleo.</p>
+          <p>«Maison typique», dice el letrero que clavaron en la fachada. La casa copia una postal sacada de otra postal y no hace falta buscar cuál fue la primera. Suelta la línea en el aire, sin atarla a nadie, y deja que la tomen.</p>
         </div>
-        <div class="accion"><div class="mandos" role="group" aria-label="Suelta la línea cerca de">
-          <p class="orden">Suelta la línea cerca de</p>
-          <button type="button" data-uso="a" aria-pressed="false">Quienes la habitan</button>
-          <button type="button" data-uso="b" aria-pressed="false">La fiesta que la cruza</button>
+        <div class="accion">
+          <div class="mandos" role="group" aria-label="Suelta la línea cerca de">
+            <p class="orden">Suelta la línea cerca de</p>
+            <button type="button" data-uso="a" aria-pressed="false">Quienes la habitan</button>
+            <button type="button" data-uso="b" aria-pressed="false">La fiesta que la cruza</button>
+          </div>
+          <p class="dicho" role="status" data-a="La casa se enciende por dentro y por fuera con óleo ámbar y azul petróleo." data-b="El óleo rojo y turquesa enciende toda la fachada al paso de la fiesta por la calle."></p>
         </div>
-        <p class="dicho" role="status" data-a="La casa se enciende en ámbar y azul petróleo." data-b="La casa se enciende en rojo y turquesa."></p></div>
       </div>
-    </section>
+      <div class="zocalo"></div>
+    </div>
+    <div class="escena" data-mundo="5">
+      <img src="img/m5-gris.webp" srcset="img/m5-gris-s.webp 1280w, img/m5-gris.webp 2560w" sizes="100vw" width="2560" height="1330" alt="Una casa del Barrio Viejo con un letrero impreso, en grises." loading="lazy">
+      <canvas aria-hidden="true"></canvas>
+      <svg class="hilo" aria-hidden="true"></svg>
+    </div>
+  </section>
 
-  <section class="origen" aria-labelledby="t-origen">
-    <h2 id="t-origen">La ciudad salió de unos dibujos</h2>
-    <p class="entrada">Néstor De León Llanos los pintó en Krita y Rebelle, a mano y. De ellos salieron muchas formas de la ciudad.</p>
+  <section class="muro origen" id="dibujos" aria-labelledby="t-origen">
+    <h2 id="t-origen">La ciudad empezó en estos dibujos</h2>
+    <p class="entrada">Néstor De León Llanos los pintó a mano en Krita y Rebelle. Varias siluetas y escenas sueltas de esa serie pasaron después a los barrios del juego.</p>
     <div class="pares">
-      <figure class="par"><div><img src="img/city-lights.webp" loading="lazy" width="392" height="520" alt="Dibujo: dos zepelines oscuros sobre una ciudad al anochecer"><img src="img/r-zepelin.webp" loading="lazy" alt="Los zepelines sobre la Ciudad Alta, en el juego"></div><figcaption>Los zepelines cruzaron del cuaderno a la Ciudad Alta.</figcaption></figure>
-      <figure class="par"><div><img src="img/luna-y-paraguas.webp" loading="lazy" width="392" height="520" alt="Dibujo: una silueta con paraguas bajo la luna"><img src="img/r-paraguas.webp" loading="lazy" alt="Una persona con paraguas en el mercado, en el juego"></div><figcaption>Quien esperaba bajo la luna ahora pasa por el mercado.</figcaption></figure>
-      <figure class="par"><div><img src="img/baile.webp" loading="lazy" width="392" height="452" alt="Dibujo: una figura azul salta con los brazos abiertos"><img src="img/r-pez.webp" loading="lazy" alt="El pez que salta en el letrero del mercado, en el juego"></div><figcaption>El arco de este salto es el del pez del letrero.</figcaption></figure>
+      <figure class="par"><div><img class="juego" src="img/r-zepelin.webp" loading="lazy" alt="Los zepelines sobre la Ciudad Alta, en el juego"><img class="dibujo" src="img/city-lights.webp" loading="lazy" width="392" height="520" alt="Dibujo: dos zepelines oscuros sobre una ciudad al anochecer"></div><figcaption>Esos dos zepelines del anochecer pasaron al cielo de la Ciudad Alta.</figcaption></figure>
+      <figure class="par"><div><img class="juego" src="img/r-paraguas.webp" loading="lazy" alt="Una persona con paraguas en el mercado, en el juego"><img class="dibujo" src="img/luna-y-paraguas.webp" loading="lazy" width="392" height="520" alt="Dibujo: una silueta con paraguas bajo la luna"></div><figcaption>Quien esperaba con paraguas bajo la luna ahora cruza el mercado de pescado.</figcaption></figure>
+      <figure class="par"><div><img class="juego" src="img/r-pez.webp" loading="lazy" alt="El pez que salta en el letrero del mercado, en el juego"><img class="dibujo" src="img/baile.webp" loading="lazy" width="392" height="452" alt="Dibujo: una figura azul salta con los brazos abiertos"></div><figcaption>El arco de ese salto terminó en el pez pintado del mercado.</figcaption></figure>
     </div>
   </section>
 
   <section class="cierre" aria-labelledby="t-cierre">
     <picture><source media="(max-width: 700px)" srcset="img/regreso-s.webp"><img class="regreso" src="img/regreso.webp" loading="lazy" width="2560" height="1440" alt="La figura vuelve por el muelle entre los puestos que recuperaron el color"></picture>
-    <div class="cierre-texto">
-      <h2 id="t-cierre">El color vuelve solo donde alguien usa el signo</h2>
-      <p>Cada letrero admite dos finales y ninguno es el correcto. La ciudad que dejas al volver al muelle es la que armaste con tus líneas.</p>
+    <div class="muro cierre-texto">
+      <h2 id="t-cierre">Al volver al muelle ves la ciudad que dejaste</h2>
+      <p>Cada letrero admite varias respuestas válidas, y lo que eliges cambia qué oficio y qué colores quedan en pie. Cuando caminas de vuelta por el muelle, la pintura solo aparece donde uniste un cartel con su gente; lo demás permanece en gris.</p>
     </div>
   </section>
 </main>
 
-<footer>
+<footer id="juego">
   <div class="ficha">
     <div>
       <h2>El juego</h2>
-      <p>Port-Semblant 1.0.0, para Mac. Se juega con teclado y ratón o con mando, en español, francés e inglés. Permite reasignar los controles, reducir el movimiento, agrandar la letra y ver en pantalla los avisos sonoros. Por ahora no se puede descargar.</p>
+      <p>Port-Semblant 1.0.0, para Mac, en español, francés e inglés, con teclado y ratón o mando. Permite reasignar los controles, reducir el movimiento, agrandar la letra y ver en pantalla los avisos sonoros. Por ahora no se puede descargar.</p>
     </div>
     <div>
       <h2>Quién lo hizo</h2>
-      <p>Idea, dirección y dibujos: Néstor De León Llanos. Hecho con Unity 6.3 y Blender.</p>
+      <p>Idea, dirección y dibujos originales: Néstor De León Llanos. Hecho con Unity 6.3, Blender, Krita y Rebelle.</p>
       <p><a href="https://github.com/nestorfernando3/port-semblant-juego">Ver el código y los dibujos en GitHub</a></p>
     </div>
   </div>
 </footer>
-<button type="button" class="sonido" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path class="ondas" d="M15 9.200c1.600 1.600 1.600 4 0 5.600M17.600 6.800c3 3 3 7.400 0 10.400"/></svg><span>Oír la ciudad</span></button>
+<button type="button" class="sonido" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="ondas" d="M15 9.2c1.6 1.6 1.6 4 0 5.600M17.600 6.800c3 3 3 7.400 0 10.400"/></svg><span>Oír la ciudad</span></button>
 </body>
 </html>

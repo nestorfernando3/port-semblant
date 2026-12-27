@@ -4,9 +4,9 @@
   const quieto = matchMedia('(prefers-reduced-motion: reduce)');
   const LOCALES = {
     // Puntos en el cuadro (0 a 1), foco horizontal en pantallas anchas y estrechas, y trazo del pigmento.
-    1: { signo: [.54, .39], a: [.56, .62], b: [.327, .66], fa: [.57, .6], fb: [.372, .7], ancho: 0, angosto: .42, veta: 0, orilla: 1 },
+    1: { signo: [.54, .39], a: [.56, .62], b: [.327, .66], fa: [.57, .6], fb: [.372, .7], ancho: .51, angosto: .42, veta: 0, orilla: 1 },
     2: { signo: [.58, .42], a: [.395, .62], b: [.25, .64], fa: [.42, .64], fb: [.345, .67], ancho: .45, angosto: .43, veta: .15, orilla: 1 },
-    3: { signo: [.562, .5], a: [.243, .63], b: [.425, .64], fa: [.232, .61], fb: [.413, .62], ancho: .45, angosto: .4, veta: .8, orilla: .35 },
+    3: { signo: [.562, .5], a: [.243, .63], b: [.425, .64], fa: [.232, .61], fb: [.413, .62], ancho: .36, angosto: .4, veta: .8, orilla: .35 },
     4: { signo: [.497, .63], a: [.331, .65], b: [.66, .66], fa: [.351, .65], fb: [.655, .67], ancho: .5, angosto: .5, veta: .9, orilla: .2 },
     5: { signo: [.467, .42], a: [.236, .7], b: [.732, .7], ancho: .48, angosto: .485, veta: .6, orilla: 0, abierta: true },
   };
@@ -140,13 +140,14 @@
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     }
 
-    async elegir(uso, fin) {
+    async elegir(uso, fin, sola) {
       this.tocada = true;
       await this.preparar();
       this.de = this.uso || 'gris'; this.uso = uso;
       this.fin = uso ? (fin || (this.datos.abierta ? [this.datos[uso][0], this.datos[uso][1] - .16] : this.datos['f' + uso])) : this.fin;
       this.botones.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.uso === uso)));
-      this.dicho.textContent = uso ? this.dicho.dataset[uso] : '';
+      this.dicho.textContent = uso && !sola ? this.dicho.dataset[uso] : '';
+      if (uso) this.seccion.dataset.uso = uso; else delete this.seccion.dataset.uso;
       this.caja.classList.toggle('hecha', !!uso);
       this.base.alt = this.base.alt.replace(/, en (grises|color)\.$/, uso ? ', en color.' : ', en grises.');
       if (!this.gl) { this.base.removeAttribute('srcset'); this.base.src = this.ruta(uso || 'gris'); }
@@ -177,9 +178,9 @@
         this.aros.a?.classList.remove('cerca'); this.aros.b?.classList.remove('cerca');
         const p = pos(e), corto = dist(p, this.inicioTrazo) < 10;
         if (this.datos.abierta) {
-          if (corto) { this.punta = null; this.avisar('Arrastra la línea desde el letrero y suéltala donde quieras.'); return this.linea(); }
+          if (corto) { this.punta = null; this.avisar('Arrastra la línea fuera del letrero y suéltala en el aire, sin tocar a nadie.'); return this.linea(); }
           const [k, d] = cercano(p);
-          if (d < this.w * .045) { this.punta = null; this.avisar('Aquí la línea no se entrega a nadie. Suéltala en el aire y deja sitio.'); return this.linea(); }
+          if (d < this.w * .045) { this.punta = null; this.avisar('Aquí no toques a la persona. Suelta la línea en el aire, cerca pero dejando espacio.'); return this.linea(); }
           return this.elegir(k, this.aCuadro(p));
         }
         if (this.desde !== 'signo') {
@@ -187,7 +188,7 @@
         } else {
           const [k, d] = cercano(p);
           if (!corto && d < Math.max(70, this.w * .06)) return this.elegir(k);
-          this.avisar(corto ? 'Arrastra la línea desde el letrero hasta una persona.' : 'La línea se queda corta. Llévala hasta una persona.');
+          this.avisar(corto ? 'Arrastra la línea desde el letrero hasta una de las personas.' : 'La línea quedó lejos. Llévala hasta una de las personas.');
         }
         this.punta = this.uso ? this.aPantalla(this.fin) : null; this.linea();
       };
@@ -276,4 +277,8 @@
   }
 
   document.querySelectorAll('.mundo').forEach(s => escenas.push(new Escena(s)));
+
+  // La portada se pinta sola una vez: quien llega ve primero qué pasa cuando alguien une un letrero.
+  const portada = escenas[0];
+  portada.preparar().then(() => setTimeout(() => { if (!portada.tocada) portada.elegir('a', null, true); }, quieto.matches ? 0 : 1100));
 })();
