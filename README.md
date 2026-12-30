@@ -75,6 +75,6 @@ Néstor De León Llanos los pintó a mano en Krita y Rebelle. Los zepelines pasa
 
 ## Créditos
 
-**Idea, dirección y dibujos originales:** Néstor De León Llanos. Hecho con Unity 6.3, Blender, Krita y Rebelle. El código se puede leer en [port-semblant-codigo](https://github.com/nestorfernando3/port-semblant-codigo).
+**Idea, dirección y dibujos originales:** Néstor De León Llanos. Hecho con Unity 6.3, Blender, Krita y Rebelle, con apoyo de herramientas de inteligencia artificial. El código se puede leer en [port-semblant-codigo](https://github.com/nestorfernando3/port-semblant-codigo).
 
 <sub>Juego, imágenes, dibujos, música y textos © 2026 Néstor De León Llanos. Tipografías Alegreya Sans, Sansita y Barlow Condensed, con licencia SIL Open Font License.</sub>

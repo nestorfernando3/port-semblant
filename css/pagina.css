@@ -136,7 +136,7 @@ a:hover { text-decoration-thickness: 4px; }
 .regreso { width: 100%; height: min(94svh, 56.25vw); object-fit: cover; }
 .cierre-texto { --muro: #4b3a86; --letra: #fff4dc; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.5rem clamp(1.5rem, 5vw, 5rem); align-items: end; padding: clamp(3rem, 8vh, 5.5rem) var(--margen); }
 footer { background: var(--tinta); color: var(--cal); padding: clamp(3rem, 8vh, 5rem) var(--margen) 7rem; }
-.ficha { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 4vw, 4rem); font-size: 1.125rem; }
+.ficha { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 4vw, 4rem); font-size: 1.125rem; }
 .ficha h2 { font-size: 1.6rem; margin-bottom: .7rem; }
 .ficha p + p { margin-top: .7rem; }
 .ficha a { display: inline-block; padding-block: .6rem; }
