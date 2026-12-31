@@ -12,7 +12,7 @@
   <a href="https://nestorfernando3.github.io/port-semblant/"><img src="img/readme/boton-pagina.svg" height="52" alt="Recorrer la página"></a>
 </p>
 
-<p align="center"><sub>macOS 12 o posterior · Apple Silicon e Intel · 160 MB · español, francés e inglés · teclado y ratón o mando</sub></p>
+<p align="center"><sub>macOS 12 o posterior · Apple Silicon e Intel · 131 MB · español, francés e inglés · teclado y ratón o mando</sub></p>
 
 ---
 
@@ -56,6 +56,10 @@ Llegas al muelle antes del amanecer. Todos los carteles los firma Le Catalogue y
 | Pausa y ayuda | <kbd>Esc</kbd> | Start |
 
 Todos los controles se pueden reasignar. También puedes reducir el movimiento, agrandar la letra, subir el contraste y ver en pantalla los avisos sonoros.
+
+## Novedades de la 1.1.0
+
+El mismo juego gasta la mitad de procesador, usa menos memoria y ocupa menos de la mitad del disco. Puedes elegir el límite de fotogramas en Opciones. Todo está en el [registro de cambios](CHANGELOG.md).
 
 ## Instalar
 
